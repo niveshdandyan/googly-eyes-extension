@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Googly Eyes - Make the Internet Stare Back",
+  "version": "1.0.0",
+  "description": "Add hilarious googly eyes to any image on the web! Watch them follow your cursor and blink randomly. Make the internet stare back at you!",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "js/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": [
+        "js/utils.js",
+        "js/settings.js",
+        "js/eye-scaler.js",
+        "js/eye-renderer.js",
+        "js/eye-physics.js",
+        "js/eye-animation.js",
+        "js/content-script.js"
+      ],
+      "css": ["css/googly-eyes.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "32": "icons/icon32.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    },
+    "default_title": "Googly Eyes Settings"
+  },
+  "icons": {
+    "16": "icons/icon16.svg",
+    "32": "icons/icon32.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  },
+  "options_page": "options/options.html"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Left Eye -->
+  <circle cx="5" cy="8" r="4" fill="white" stroke="#333" stroke-width="0.5"/>
+  <circle cx="5.5" cy="8" r="2" fill="#1a1a2e"/>
+  <circle cx="4.5" cy="7" r="0.5" fill="white"/>
+
+  <!-- Right Eye -->
+  <circle cx="11" cy="8" r="4" fill="white" stroke="#333" stroke-width="0.5"/>
+  <circle cx="11.5" cy="8" r="2" fill="#1a1a2e"/>
+  <circle cx="10.5" cy="7" r="0.5" fill="white"/>
+</svg>

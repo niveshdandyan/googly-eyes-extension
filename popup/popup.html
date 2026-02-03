@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Googly Eyes</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="popup-header">
+      <div class="logo-container">
+        <div class="logo-eyes">
+          <div class="logo-eye">
+            <div class="logo-pupil"></div>
+          </div>
+          <div class="logo-eye">
+            <div class="logo-pupil"></div>
+          </div>
+        </div>
+        <h1 class="popup-title">Googly Eyes</h1>
+      </div>
+    </header>
+
+    <!-- Main Toggle -->
+    <section class="section main-toggle-section">
+      <label class="toggle-container" for="main-toggle">
+        <span class="toggle-label">Enable Extension</span>
+        <div class="toggle-switch">
+          <input type="checkbox" id="main-toggle" class="toggle-input" checked>
+          <span class="toggle-slider">
+            <span class="toggle-eye"></span>
+          </span>
+        </div>
+      </label>
+    </section>
+
+    <!-- Settings -->
+    <section class="section settings-section">
+      <!-- Eye Style -->
+      <div class="setting-row">
+        <label for="eye-style" class="setting-label">Eye Style</label>
+        <div class="select-wrapper">
+          <select id="eye-style" class="styled-select">
+            <option value="classic">Classic</option>
+            <option value="cartoon">Cartoon</option>
+            <option value="anime">Anime</option>
+            <option value="pixel">Pixel</option>
+            <option value="realistic">Realistic</option>
+          </select>
+          <span class="select-arrow"></span>
+        </div>
+      </div>
+
+      <!-- Size Slider -->
+      <div class="setting-row">
+        <label for="eye-size" class="setting-label">
+          Size: <span id="size-value">100%</span>
+        </label>
+        <div class="slider-container">
+          <input type="range" id="eye-size" class="styled-slider" min="50" max="200" value="100">
+          <div class="slider-track">
+            <div class="slider-fill" id="size-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checkboxes -->
+      <div class="checkbox-group">
+        <label class="checkbox-container">
+          <input type="checkbox" id="serious-mode" class="checkbox-input">
+          <span class="checkbox-custom">
+            <svg class="checkbox-icon" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+          <span class="checkbox-label">Serious Mode</span>
+          <span class="checkbox-tooltip" title="Reduces silliness for work environments">?</span>
+        </label>
+        <label class="checkbox-container">
+          <input type="checkbox" id="enable-sounds" class="checkbox-input">
+          <span class="checkbox-custom">
+            <svg class="checkbox-icon" viewBox="0 0 24 24">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+          <span class="checkbox-label">Enable Sounds</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section stats-section">
+      <h2 class="section-title">Stats</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">🖼️</span>
+          <span class="stat-value" id="images-count">0</span>
+          <span class="stat-label">Images with Eyes</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">👁️</span>
+          <span class="stat-value" id="blinks-count">0</span>
+          <span class="stat-label">Total Blinks</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="popup-footer">
+      <a href="#" id="help-link" class="footer-link" tabindex="0">
+        <svg class="footer-icon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        Help
+      </a>
+      <a href="options.html" id="options-link" class="footer-link" tabindex="0">
+        <svg class="footer-icon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+        Settings
+      </a>
+      <a href="#" id="about-link" class="footer-link" tabindex="0">
+        <svg class="footer-icon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        About
+      </a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

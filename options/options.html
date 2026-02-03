@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Googly Eyes - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-container">
+    <!-- Header -->
+    <header class="options-header">
+      <div class="header-content">
+        <div class="logo-container">
+          <div class="logo-eyes">
+            <div class="logo-eye">
+              <div class="logo-pupil"></div>
+            </div>
+            <div class="logo-eye">
+              <div class="logo-pupil"></div>
+            </div>
+          </div>
+          <div class="header-text">
+            <h1 class="header-title">Googly Eyes</h1>
+            <p class="header-subtitle">Extension Settings</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="reset-btn" class="btn btn-secondary" type="button">
+            <svg class="btn-icon" viewBox="0 0 24 24">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+            Reset to Defaults
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="options-main">
+      <div class="options-grid">
+        <!-- Basic Settings -->
+        <section class="options-section">
+          <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+            Basic Settings
+          </h2>
+
+          <!-- Main Toggle -->
+          <div class="setting-item">
+            <div class="setting-info">
+              <label for="main-toggle" class="setting-label">Enable Extension</label>
+              <p class="setting-description">Turn googly eyes on or off for all websites</p>
+            </div>
+            <div class="toggle-switch">
+              <input type="checkbox" id="main-toggle" class="toggle-input" checked>
+              <span class="toggle-slider">
+                <span class="toggle-eye"></span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Eye Style -->
+          <div class="setting-item">
+            <div class="setting-info">
+              <label for="eye-style" class="setting-label">Eye Style</label>
+              <p class="setting-description">Choose the appearance of the googly eyes</p>
+            </div>
+            <div class="select-wrapper">
+              <select id="eye-style" class="styled-select">
+                <option value="classic">Classic</option>
+                <option value="cartoon">Cartoon</option>
+                <option value="anime">Anime</option>
+                <option value="pixel">Pixel</option>
+                <option value="realistic">Realistic</option>
+              </select>
+              <span class="select-arrow"></span>
+            </div>
+          </div>
+
+          <!-- Eye Size -->
+          <div class="setting-item setting-item-vertical">
+            <div class="setting-info">
+              <label for="eye-size" class="setting-label">
+                Eye Size: <span id="size-value" class="value-badge">100%</span>
+              </label>
+              <p class="setting-description">Adjust the size of the googly eyes (50% - 200%)</p>
+            </div>
+            <div class="slider-container">
+              <span class="slider-min">50%</span>
+              <input type="range" id="eye-size" class="styled-slider" min="50" max="200" value="100">
+              <span class="slider-max">200%</span>
+            </div>
+          </div>
+
+          <!-- Serious Mode -->
+          <div class="setting-item">
+            <div class="setting-info">
+              <label for="serious-mode" class="setting-label">Serious Mode</label>
+              <p class="setting-description">Reduce animations and effects for work environments</p>
+            </div>
+            <label class="checkbox-container">
+              <input type="checkbox" id="serious-mode" class="checkbox-input">
+              <span class="checkbox-custom">
+                <svg class="checkbox-icon" viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </label>
+          </div>
+
+          <!-- Enable Sounds -->
+          <div class="setting-item">
+            <div class="setting-info">
+              <label for="enable-sounds" class="setting-label">Enable Sounds</label>
+              <p class="setting-description">Play fun sounds when eyes blink or react</p>
+            </div>
+            <label class="checkbox-container">
+              <input type="checkbox" id="enable-sounds" class="checkbox-input">
+              <span class="checkbox-custom">
+                <svg class="checkbox-icon" viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Advanced Settings -->
+        <section class="options-section">
+          <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24">
+              <line x1="4" y1="21" x2="4" y2="14"></line>
+              <line x1="4" y1="10" x2="4" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12" y2="3"></line>
+              <line x1="20" y1="21" x2="20" y2="16"></line>
+              <line x1="20" y1="12" x2="20" y2="3"></line>
+              <line x1="1" y1="14" x2="7" y2="14"></line>
+              <line x1="9" y1="8" x2="15" y2="8"></line>
+              <line x1="17" y1="16" x2="23" y2="16"></line>
+            </svg>
+            Advanced Settings
+          </h2>
+
+          <!-- Blink Speed -->
+          <div class="setting-item setting-item-vertical">
+            <div class="setting-info">
+              <label for="blink-speed" class="setting-label">
+                Blink Speed: <span id="blink-value" class="value-badge">Normal</span>
+              </label>
+              <p class="setting-description">How often the eyes blink automatically</p>
+            </div>
+            <div class="slider-container">
+              <span class="slider-min">Slow</span>
+              <input type="range" id="blink-speed" class="styled-slider" min="1" max="5" value="3">
+              <span class="slider-max">Fast</span>
+            </div>
+          </div>
+
+          <!-- Movement Speed -->
+          <div class="setting-item setting-item-vertical">
+            <div class="setting-info">
+              <label for="movement-speed" class="setting-label">
+                Movement Speed: <span id="movement-value" class="value-badge">Normal</span>
+              </label>
+              <p class="setting-description">How quickly the pupils follow your cursor</p>
+            </div>
+            <div class="slider-container">
+              <span class="slider-min">Slow</span>
+              <input type="range" id="movement-speed" class="styled-slider" min="1" max="5" value="3">
+              <span class="slider-max">Fast</span>
+            </div>
+          </div>
+
+          <!-- Physics Toggle -->
+          <div class="setting-item">
+            <div class="setting-info">
+              <label for="physics-enabled" class="setting-label">Physics / Inertia</label>
+              <p class="setting-description">Enable realistic physics and momentum for eye movement</p>
+            </div>
+            <label class="checkbox-container">
+              <input type="checkbox" id="physics-enabled" class="checkbox-input" checked>
+              <span class="checkbox-custom">
+                <svg class="checkbox-icon" viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Site Management -->
+        <section class="options-section">
+          <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            Site Management
+          </h2>
+
+          <!-- Whitelist -->
+          <div class="setting-item setting-item-vertical">
+            <div class="setting-info">
+              <label for="whitelist" class="setting-label">Whitelist (Only on these sites)</label>
+              <p class="setting-description">Enter domains separated by commas. Leave empty to enable on all sites.</p>
+            </div>
+            <textarea id="whitelist" class="styled-textarea" placeholder="example.com, another-site.org"></textarea>
+          </div>
+
+          <!-- Blacklist -->
+          <div class="setting-item setting-item-vertical">
+            <div class="setting-info">
+              <label for="blacklist" class="setting-label">Blacklist (Disable on these sites)</label>
+              <p class="setting-description">Enter domains where googly eyes should never appear.</p>
+            </div>
+            <textarea id="blacklist" class="styled-textarea" placeholder="serious-work.com, banking-site.com"></textarea>
+          </div>
+        </section>
+
+        <!-- Keyboard Shortcuts -->
+        <section class="options-section">
+          <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24">
+              <rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect>
+              <path d="M6 8h.001"></path>
+              <path d="M10 8h.001"></path>
+              <path d="M14 8h.001"></path>
+              <path d="M18 8h.001"></path>
+              <path d="M8 12h.001"></path>
+              <path d="M12 12h.001"></path>
+              <path d="M16 12h.001"></path>
+              <path d="M7 16h10"></path>
+            </svg>
+            Keyboard Shortcuts
+          </h2>
+
+          <div class="shortcuts-list">
+            <div class="shortcut-item">
+              <span class="shortcut-keys">
+                <kbd>Alt</kbd> + <kbd>G</kbd>
+              </span>
+              <span class="shortcut-desc">Toggle extension on/off</span>
+            </div>
+            <div class="shortcut-item">
+              <span class="shortcut-keys">
+                <kbd>Alt</kbd> + <kbd>B</kbd>
+              </span>
+              <span class="shortcut-desc">Force all eyes to blink</span>
+            </div>
+            <div class="shortcut-item">
+              <span class="shortcut-keys">
+                <kbd>Alt</kbd> + <kbd>S</kbd>
+              </span>
+              <span class="shortcut-desc">Toggle serious mode</span>
+            </div>
+          </div>
+          <p class="shortcuts-note">
+            <svg class="note-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            Customize shortcuts in chrome://extensions/shortcuts
+          </p>
+        </section>
+
+        <!-- Import/Export -->
+        <section class="options-section">
+          <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Import / Export
+          </h2>
+
+          <div class="import-export-actions">
+            <button id="export-btn" class="btn btn-primary" type="button">
+              <svg class="btn-icon" viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="17 8 12 3 7 8"></polyline>
+                <line x1="12" y1="3" x2="12" y2="15"></line>
+              </svg>
+              Export Settings
+            </button>
+            <label class="btn btn-secondary file-input-label">
+              <svg class="btn-icon" viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Import Settings
+              <input type="file" id="import-input" accept=".json" hidden>
+            </label>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="options-footer">
+      <p class="footer-text">
+        Googly Eyes v1.0 - Made with
+        <span class="heart">&#10084;</span>
+        and a lot of silliness
+      </p>
+      <div class="footer-links">
+        <a href="#" class="footer-link" id="privacy-link">Privacy Policy</a>
+        <span class="footer-divider">|</span>
+        <a href="#" class="footer-link" id="support-link">Support</a>
+        <span class="footer-divider">|</span>
+        <a href="#" class="footer-link" id="github-link">GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">
+    <span class="toast-icon"></span>
+    <span class="toast-message"></span>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
